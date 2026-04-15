@@ -44,12 +44,12 @@ MyDiary API v1 is a RESTful backend built with the Flask framework, designed to 
     ```
 3. **Set up a virtual environment**
     ```bash
-    python3 -m venv venv
+    uv venv
     source venv/bin/activate
     ```
 4. **Install dependencies**
     ```bash
-    pip install -r requirements.txt
+    uv sync
     ```
 
 ## Environment Variables
