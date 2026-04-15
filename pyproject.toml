@@ -1,0 +1,14 @@
+[project]
+name = "mydiary-api-v1"
+description = "A RESTful API for MyDiary built with Flask, featuring JWT auth and Postgres database support."
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "coverage==4.5.1",
+    "coveralls==1.3.0",
+    "faker==0.8.17",
+    "flask==1.0.2",
+    "pyjwt==1.6.4",
+    "pytest==3.6.3",
+    "python-dotenv==0.8.2",
+]
